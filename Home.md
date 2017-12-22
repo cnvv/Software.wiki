@@ -11,6 +11,7 @@ http://www.caj11.com/lit/vip/
 http://datahref.com/archives/10
 JsoupXpath：   https://github.com/zhegexiaohuozi/JsoupXpath
 https://www.cnblogs.com/wanghaomiao/p/4899355.html
+技术：HttpClient、Jsoup
 
 
 spring boot http://412887952-qq-com.iteye.com/blog/2292728
