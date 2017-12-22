@@ -6,3 +6,10 @@ http://www.open-open.com/jsoup/parsing-a-document.htm
 2.论文，文献，期刊下载
 http://lib.sstir.cn/
 http://www.caj11.com/lit/vip/
+
+3.爬虫文档
+http://datahref.com/archives/10
+JsoupXpath：   https://github.com/zhegexiaohuozi/JsoupXpath
+
+
+spring boot http://412887952-qq-com.iteye.com/blog/2292728
