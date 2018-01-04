@@ -15,3 +15,10 @@ https://www.cnblogs.com/wanghaomiao/p/4899355.html
 
 
 spring boot http://412887952-qq-com.iteye.com/blog/2292728
+
+4.Java反编译工具
+http://blog.csdn.net/r3t7o7/article/details/57074722
+jad 官方网站：http://varaneckas.com/jad/
+JD-GUI 官方网站：http://jd.benow.ca/
+
+5.
